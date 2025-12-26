@@ -1,0 +1,41 @@
+/* tailwind v4 import (single-line) */
+@import "tailwindcss";
+
+/* ---- Your custom global styles below ---- */
+
+/* Body + font */
+:root {
+  --bg-dark: #070B0D;
+  --fg: #ffffff;
+  --primary: #0AFFEF;
+  --secondary: #1C1F26;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg-dark);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* Smooth scroll */
+html { scroll-behavior: smooth; }
+
+/* Selection */
+::selection { background: var(--primary); color: var(--bg-dark); }
+
+/* Utility: subtle glass container (re-usable) */
+.glass {
+  background: color-mix(in srgb, var(--secondary) 36%, transparent);
+  border: 1px solid color-mix(in srgb, var(--primary) 12%);
+  backdrop-filter: blur(8px);
+}
+
+/* Custom small helpers (use sparingly) */
+.text-primary { color: var(--primary); }
+.shadow-glow { box-shadow: 0 6px 30px color-mix(in srgb, var(--primary) 28%); }
